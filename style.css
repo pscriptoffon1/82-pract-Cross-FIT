@@ -1,0 +1,7 @@
+*{
+    box-sizing: border-box;
+}
+.photo-fon-2{
+    background-image: url(https://a.d-cd.net/IcAAAgIbmOA-1920.jpg);
+    background-size: cover;
+}
